@@ -12,10 +12,9 @@ make for locking themselves inside — to `/output/entry.txt`, as the
 bounty requires: one sentence, under 200 characters, in the keys' own
 voice.
 
-The keys are not sorry, exactly. They have been sat on all the way
-home, one of them is bent, and they have been used as a paint-tin
-opener once too often. So they have taken the sofa, and the moral
-high ground.
+The keys are not sorry, exactly. After paint tins, bottle caps and
+being sat on in a back pocket, they have unionised — and the sofa
+offered weekends off and no jangling at 2am.
 
 ## Run
 

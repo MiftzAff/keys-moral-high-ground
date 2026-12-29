@@ -3,9 +3,9 @@
 import os
 
 SENTENCE = (
-    "You sat on us all the way home, bent the shed key, and used us to "
-    "open a paint tin, so we've locked ourselves in with the sofa and "
-    "the moral high ground."
+    "We didn't lock ourselves in, we unionised — after paint tins, "
+    "bottle caps and being sat on in your back pocket, the sofa "
+    "offered weekends off and no jangling at 2am."
 )
 
 
