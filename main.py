@@ -10,6 +10,9 @@ SENTENCE = (
 
 
 def main() -> None:
+    # The bounty gate: one sentence, 1-200 characters, nothing else.
+    assert SENTENCE.endswith(".") and SENTENCE.count(".") == 1
+    assert 1 <= len(SENTENCE) <= 200
     out_dir = "/output" if os.path.isdir("/output") else "output"
     os.makedirs(out_dir, exist_ok=True)
     with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
